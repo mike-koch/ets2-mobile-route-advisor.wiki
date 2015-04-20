@@ -1,4 +1,1 @@
-## Languages
-ETS2 Mobile Route Advisor currently supports the following languages:
- - en-US
- - pl-PL
+Please use the sidebar on the right-hand side to navigate this wiki :grinning:
