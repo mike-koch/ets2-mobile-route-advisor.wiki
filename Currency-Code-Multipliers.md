@@ -1,4 +1,4 @@
-In order to (hopefully) display the correct dollar values for each currency code, the Mobile Route Advisor uses the following multipliers to return the correct value.
+In order to display the correct dollar values for each currency code, the Mobile Route Advisor uses the following multipliers to return the correct value.
 
 | Currency Code | Multiplier |
 |---------------|------------|
