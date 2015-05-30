@@ -21,3 +21,5 @@ Below are all of the options for the `config.json` file, and the valid choices f
 | **`po-PO.json`** | **Polish (Poland)** |
 
 _**Bold** indicates that the language file has not been updated to 2.0.0, and therefore some text may be a mixture of the translated language and English (US)._
+
+_**Polish** language is not currently available but should be really soon._
