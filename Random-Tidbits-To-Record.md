@@ -1,0 +1,1 @@
+**OpenLayers 3 Documentation:** http://openlayers.org/en/v3.0.0/apidoc/ol.source.Vector.html
