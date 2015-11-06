@@ -9,14 +9,4 @@ Below are all of the options for the `config.json` file, and the valid choices f
 | currencyCode| Currency code to display on screen.  | **`EUR`**, **`CHF`**, **`CZK`** <br> **`GBP`**, **`PLN`**, **`HUF`**
 
 ### Included Language `.json` files
-| File Name    | Language        |
-|--------------|-----------------|
-| `en-US.json` | English (United States)    |
-| `pl-PL.json` | Polish (Poland)     |
-| `pt-BR.json` | Portuguese (Brazil) |
-| **`fr-CA.json`** | **French (Canada)**     |
-| **`de-DE.json`** | **German (Germany)**   |
-| **`it-IT.json`** | **Italian (Italy)** |
-| **`es-ES.json`** | **Spanish (Spain)** |
-
-_**Bold** indicates that the language file has not been updated to 3.0.0, and therefore some text may be a mixture of the translated language and English (US)._
+All language files are available at http://mikekoch.me/ets2-mobile-route-advisor.
