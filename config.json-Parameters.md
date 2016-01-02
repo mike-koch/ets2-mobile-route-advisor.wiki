@@ -7,6 +7,7 @@ Below are all of the options for the `config.json` file, and the valid choices f
 | timeFormat | Format used to display the in-game time (either 24-hour or 12-hour (AM/PM)) | **`24h`** for 24-hour format <br> **`12h`** for 12-hour format |
 | weightUnits| Units to display trailer mass in | **`kg`** for kilograms <br> **`t`** for tons
 | currencyCode| Currency code to display on screen.  | **`EUR`**, **`CHF`**, **`CZK`** <br> **`GBP`**, **`PLN`**, **`HUF`**
+| checkForUpdates| Setting to turn on/off automatic update checking | **`true`** to check for updates automatically<br> **`false`** to turn off automatic update checking
 
 ### Included Language `.json` files
 All language files are available at http://mikekoch.me/ets2-mobile-route-advisor.
