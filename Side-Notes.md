@@ -2,11 +2,9 @@
 
 Some parts of the Telemetry API return different units in ETS2 and ATS.
 
-| Property | Return Type (ETS2) | Return Type (ATS) |
-|----------|--------------------|-------------------|
-| Speed    | kmh                | kmh               |
-| Job Income   | EUR            | USD               |
-| 
+| Property     | Return Type (ETS2) | Return Type (ATS) |
+|--------------|--------------------|-------------------|
+| Job Income   | EUR                | USD               |
 
 #### Currency Code Multipliers
 
