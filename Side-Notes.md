@@ -17,7 +17,6 @@ In order to display the correct dollar values for each currency code, the Mobile
 
 | Currency Code | Multiplier (ETS2) |
 |---------------|-------------------|
-| USD           | -                 |
 | EUR           | 1                 |
 | CHF           | 1.2               |
 | CZK           | 25                |
