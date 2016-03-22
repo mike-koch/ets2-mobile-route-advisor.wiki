@@ -23,6 +23,6 @@ In order to display the correct dollar values for each currency code, the Mobile
 | GBP           | 0.8               |
 | PLN           | 4.2               |
 | HUF           | 293               |
-| **DKK**       | **7.5**           |
-| **SEK**       | **9.4**           |
-| **NOK**       | **8.6**           |
+| DKK           | 7.5               |
+| SEK           | 9.4               |
+| NOK           | 8.6               |
