@@ -26,6 +26,8 @@ for (var i = 0; i < 8; i++)
 ```
 ![](https://i.imgur.com/n45636m.png)
 
+The *red* lines indicate where each node in the road is.
+
 Prefabs are a bit different as you cannot simply calculate the curvature. Currently, TsMap uses the AI traffic lanes to determine how the prefab is built.
 
 ### Roads in OSM
