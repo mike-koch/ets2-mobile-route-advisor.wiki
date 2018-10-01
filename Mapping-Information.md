@@ -34,3 +34,6 @@ Prefabs are a bit different as you cannot simply calculate the curvature. Curren
 Roads in OSM are built by creating a `way`, which is a collection of `nodes` (each `node` has a latitude and longitude... or in ETS2/ATS' case, its coordinates). **Unlike ETS2/ATS' roads, OSM's roads do not have curvature between nodes; they are straight lines**
 
 Random thought on prefabs with OSM: Perhaps we can just take each "point" in the prefab as an OSM node?
+
+#### Basic OSM Data Model
+![](http://www.osmsharp.com/static/osm-data-model.png)
