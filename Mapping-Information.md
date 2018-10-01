@@ -37,3 +37,6 @@ Random thought on prefabs with OSM: Perhaps we can just take each "point" in the
 
 #### Basic OSM Data Model
 ![](http://www.osmsharp.com/static/osm-data-model.png)
+
+#### Navigation
+[edoaxyz/ts-map](https://github.com/edoaxyz/ts-map) apparently has a navigation sample using Dijkstra's algorithm. Additionally, nlhans also has an A\* implementation over at https://github.com/nlhans/ets2-map/blob/master/Ets2Map/Ets2Map/Ets2NavigationRoute.cs#L39
